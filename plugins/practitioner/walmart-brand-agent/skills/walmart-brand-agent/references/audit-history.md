@@ -1,0 +1,3 @@
+# Audit and usage history
+For questions about who used an asset, access history, downloads, modifications or publication, retrieve actual authoritative records: AEM version/activity history, created/modified metadata, publish/replication activity and available platform audit logs. Respect permissions and the fixed context.
+Report only events actually returned, distinguishing modification, publication, access, download and usage. Do not infer usage from modification or reconstruct a trail from the conversation. If an event log is unavailable or not retrievable, state this explicitly. Do not append a self-reported record of the current request.

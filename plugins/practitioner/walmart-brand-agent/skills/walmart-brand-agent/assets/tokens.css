@@ -1,0 +1,27 @@
+:root {
+  /* Primary */
+  --wmt-true-blue: #0053E2;
+  --wmt-white: #FFFFFF;
+  --wmt-spark-yellow: #FFC220;
+  /* Accent Blues */
+  --wmt-sky-blue: #A0DDF7;
+  --wmt-everyday-blue: #40BDF5;
+  --wmt-bentonville-blue: #001E60;
+  /* Semantic */
+  --wmt-error: #EA1100;
+  --wmt-success: #2A8703;
+  --wmt-warning-text: #995213;
+  --wmt-warning-bg: #FFF8E1;
+  /* Neutrals */
+  --wmt-gray-5: #F8F8F8;
+  --wmt-gray-10: #F1F1F2;
+  --wmt-gray-50: #C0C0C8;
+  --wmt-gray-100: #74747B;
+  --wmt-gray-160: #2E2F32;
+  /* Typography */
+  --wmt-font: 'Everyday Sans', sans-serif;
+  /* Layout (example for 1920px) */
+  --wmt-margin: 80px;
+  --wmt-radius: 30px;
+  --wmt-outline: 1pt;
+}
