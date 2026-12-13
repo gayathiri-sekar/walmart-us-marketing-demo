@@ -1,8 +1,8 @@
 {
   "name": "my-workflow",
-  "description": "End-to-end workflow for creating and managing domain objects in My Product",
+  "description": "Scaffold example practitioner workflow plugin (template). Replace or remove before production publish.",
   "version": "0.1.0",
-  "dependencies": {
-    "system": ["my-data-service"]
+  "author": {
+    "name": "Walmart US Marketing"
   }
 }

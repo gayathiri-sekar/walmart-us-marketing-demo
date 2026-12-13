@@ -1,5 +1,8 @@
 {
   "name": "aem-aep-content-lineage",
-  "description": "AEM to AEP Content Lineage",
-  "version": "0.1.0"
+  "description": "Trace the full lineage of AEM content (pages, content fragments, assets) into Adobe Experience Platform — datasets, audiences, AJO journeys, campaigns, and destination activations.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Walmart US Marketing"
+  }
 }

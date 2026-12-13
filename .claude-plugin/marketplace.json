@@ -1,20 +1,27 @@
 {
-  "name": "walmart-us-marketing",
+  "name": "walmart-us-marketing-demo",
   "owner": {
     "name": "Walmart US Marketing"
   },
+  "metadata": {
+    "description": "Walmart US Marketing demo marketplace — practitioner plugins for brand governance and content lineage.",
+    "version": "1.0.0"
+  },
   "plugins": [
+    {
+      "name": "walmart-brand-agent",
+      "source": "./plugins/practitioner/walmart-brand-agent",
+      "description": "Apply and review Walmart brand guidelines across UIs, reports, and marketing layouts; find and reuse Walmart-approved assets from AEM."
+    },
     {
       "name": "aem-aep-content-lineage",
       "source": "./plugins/practitioner/aem-aep-content-lineage",
-      "description": "Trace content lineage across AEM and AEP.",
-      "version": "0.1.0"
+      "description": "Trace AEM content lineage into Adobe Experience Platform — datasets, audiences, AJO journeys, campaigns, and destination activations."
     },
     {
       "name": "my-workflow",
       "source": "./plugins/practitioner/my-workflow",
-      "description": "Example practitioner workflow plugin.",
-      "version": "0.1.0"
+      "description": "Scaffold example practitioner workflow plugin (template)."
     }
   ]
 }
