@@ -7,7 +7,9 @@ description: Apply Walmart brand guidelines to UIs, dashboards, reports, HTML, m
   answer asset audit, access and usage history questions. Use for design-only, asset-only
   or combined brand workflows.
 metadata:
-  author: user
+  version: "1.0.0"
+  lifecycle: ga
+  author: Walmart US Marketing
 ---
 # Walmart Brand Agent
 

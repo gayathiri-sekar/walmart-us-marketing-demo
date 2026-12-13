@@ -1,0 +1,8 @@
+{
+  "name": "walmart-brand-agent",
+  "description": "Apply Walmart brand guidelines to UIs, dashboards, reports, HTML, marketing layouts and copy; review brand compliance (colors, typography, logos, lockups, pricing, accessibility, voice); and find, preview, download or reuse Walmart-approved assets from AEM Assets.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Walmart US Marketing"
+  }
+}
