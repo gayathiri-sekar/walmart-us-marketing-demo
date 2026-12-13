@@ -1,0 +1,20 @@
+{
+  "name": "walmart-us-marketing",
+  "owner": {
+    "name": "Walmart US Marketing"
+  },
+  "plugins": [
+    {
+      "name": "aem-aep-content-lineage",
+      "source": "./plugins/practitioner/aem-aep-content-lineage",
+      "description": "Trace content lineage across AEM and AEP.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "my-workflow",
+      "source": "./plugins/practitioner/my-workflow",
+      "description": "Example practitioner workflow plugin.",
+      "version": "0.1.0"
+    }
+  ]
+}
